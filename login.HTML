@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadCo | Login</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ThreadCo</h1>
+    <p>Wear the Code. Live the Street.</p>
+
+    <nav>
+        <a href="throdgo.HTML">Home</a>
+        <a href="Product.HTML">Products</a>
+        <a href="contact.HTML">Contact</a>
+        <a href="login.HTML" aria-current="page">Login</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+
+    <section class="auth-box">
+
+        <h2>Welcome to ThreadCo</h2>
+        <p>Login to explore your street style.</p>
+
+        <div class="auth-tabs">
+            <button type="button" id="showLogin" class="active">
+                Login
+            </button>
+
+            <button type="button" id="showSignup">
+                Sign Up
+            </button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm" aria-hidden="false">
+
+            <h3>Login to Your Account</h3>
+
+            <label for="loginEmail">Email Address</label>
+            <input
+                type="email"
+                id="loginEmail"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+            >
+
+            <label for="loginPassword">Password</label>
+            <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                placeholder="Enter your password"
+                minlength="6"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+            <p class="auth-message" id="loginMessage" role="status" aria-live="polite"></p>
+
+            <p>
+                Don't have an account?
+                <a href="#" id="switchToSignup">Sign Up</a>
+            </p>
+
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signupForm" class="hidden" aria-hidden="true">
+
+            <h3>Create New Account</h3>
+
+            <label for="signupName">Full Name</label>
+            <input
+                type="text"
+                id="signupName"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+            >
+
+            <label for="signupEmail">Email Address</label>
+            <input
+                type="email"
+                id="signupEmail"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+            >
+
+            <label for="signupPassword">Create Password</label>
+            <input
+                type="password"
+                id="signupPassword"
+                name="password"
+                placeholder="Minimum 6 characters"
+                minlength="6"
+                autocomplete="new-password"
+                required
+            >
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                placeholder="Confirm your password"
+                minlength="6"
+                autocomplete="new-password"
+                required
+            >
+
+            <button type="submit">Create Account</button>
+
+            <p class="auth-message" id="signupMessage" role="status" aria-live="polite"></p>
+
+            <p>
+                Already have an account?
+                <a href="#" id="switchToLogin">Login</a>
+            </p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 ThreadCo. All Rights Reserved.</p>
+    <p>Wear the Code. Live the Street.</p>
+</footer>
+
+<script src="script1.js"></script>
+
+</body>
+</html>

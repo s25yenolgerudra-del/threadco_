@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadCo | Products</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<header>
+    <h1>ThreadCo</h1>
+    <p>Wear the Code. Live the Street.</p>
+
+    <button type="button" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav id="mainNav">
+        <a href="throdgo.HTML">Home</a>
+        <a href="Product.HTML">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="Product.HTML">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h2>Our Collection</h2>
+        <p>Explore the latest streetwear collection at ThreadCo.</p>
+    </section>
+
+    <section class="filters-panel">
+        <h2>Find Your Style</h2>
+
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search products..."
+        >
+
+        <label for="categoryFilter">Choose Category:</label>
+        <select id="categoryFilter">
+            <option value="all">All Products</option>
+            <option value="tshirts">T-Shirts</option>
+            <option value="hoodies">Hoodies</option>
+            <option value="jackets">Jackets</option>
+        </select>
+
+        <label for="sortProducts">Sort by Price:</label>
+        <select id="sortProducts">
+            <option value="default">Default</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+        </select>
+    </section>
+
+    <section>
+        <h2>All Products</h2>
+
+        <div class="product-list" id="productList">
+
+            <article class="product-card" data-category="tshirts" data-price="799">
+                <img src="images/product 1.jpg" alt="Classic T-Shirt">
+                <h3>Classic Streetwear T-Shirt</h3>
+                <p>₹799</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="hoodies" data-price="1499">
+                <img src="images/product 2.jpg" alt="Urban Hoodie">
+                <h3>Urban Oversized Hoodie</h3>
+                <p>₹1499</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="jackets" data-price="1999">
+                <img src="images/product 3.jpg" alt="Street Jacket">
+                <h3>Street Style Jacket</h3>
+                <p>₹1999</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="tshirts" data-price="999">
+                <img src="images/product 4.jpg" alt="Graphic T-Shirt">
+                <h3>Graphic Printed T-Shirt</h3>
+                <p>₹999</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="table-container">
+        <h2>Product Comparison</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Classic Streetwear T-Shirt</td>
+                    <td>T-Shirt</td>
+                    <td>₹799</td>
+                </tr>
+
+                <tr>
+                    <td>Urban Oversized Hoodie</td>
+                    <td>Hoodie</td>
+                    <td>₹1499</td>
+                </tr>
+
+                <tr>
+                    <td>Street Style Jacket</td>
+                    <td>Jacket</td>
+                    <td>₹1999</td>
+                </tr>
+
+                <tr>
+                    <td>Graphic Printed T-Shirt</td>
+                    <td>T-Shirt</td>
+                    <td>₹999</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 ThreadCo. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreadCo | Home</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<header>
+    <h1>ThreadCo</h1>
+    <p>Wear the Code. Live the Street.</p>
+
+    <button type="button" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav id="mainNav">
+        <a href="throdgo.HTML">Home</a>
+        <a href="Product.HTML">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="Product.HTML">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h2>Welcome to ThreadCo</h2>
+        <p>Discover your street style. Express yourself with confidence.</p>
+        <a href="Product.HTML" class="btn">Shop Now</a>
+    </section>
+
+    <section>
+        <h2>Featured Products</h2>
+
+        <div class="product-list">
+
+            <article class="product-card" data-category="tshirts" data-price="799">
+                <img src="images/product 1.jpg" alt="Classic Streetwear T-Shirt">
+                <h3>Classic Streetwear T-Shirt</h3>
+                <p>₹799</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="hoodies" data-price="1499">
+                <img src="images/product 2.jpg" alt="Urban Hoodie">
+                <h3>Urban Oversized Hoodie</h3>
+                <p>₹1499</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="jackets" data-price="1999">
+                <img src="images/product 3.jpg" alt="Street Jacket">
+                <h3>Street Style Jacket</h3>
+                <p>₹1999</p>
+                <button type="button" class="add-to-cart">Add to Cart</button>
+            </article>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Why Choose ThreadCo?</h2>
+        <ul>
+            <li>Premium Quality Clothing</li>
+            <li>Affordable Streetwear Fashion</li>
+            <li>Modern and Unique Designs</li>
+            <li>Comfortable Everyday Wear</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get updates about new collections and offers.</p>
+
+        <form id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 ThreadCo. All Rights Reserved.</p>
+    <p>Wear the Code. Live the Street.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
